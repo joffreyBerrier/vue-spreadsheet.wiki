@@ -5,9 +5,9 @@
 ### Install with your favorite package manager
 
 ```
-yarn add spreadsheet-vuejs
+yarn add vuejs-spreadsheet
 
-npm i spreadsheet-vuejs
+npm i vuejs-spreadsheet
 ```
 
 ### Import TableVue on your javascript file
